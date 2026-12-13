@@ -1,0 +1,33 @@
+{
+  "repo": {
+    "icon": {
+      "en-US": {
+        "sha256": "0b9a1b063de826368b95aff19e5a58395a7b22f9316a3fd37b6e1ea0513fe60f",
+        "size": 23345
+      }
+    },
+    "timestamp": 1797158942000
+  },
+  "packages": {
+    "io.github.littleopa.yuvomi": {
+      "versions": {
+        "bebc94b43e68ffcb529b7dde5510e39254009142b5f734b9e631f2088a12928c": {
+          "antiFeatures": {
+            "NonFreeDep": {
+              "de-DE": "Nur wenn kein UnifiedPush-Verteiler (z. B. ntfy) installiert ist, laufen Benachrichtigungen über die Google Play-Dienste. Wer das ganz vermeiden will, nimmt die foss-Variante von GitHub.",
+              "en-US": "Only if no UnifiedPush distributor (e.g. ntfy) is installed, push notifications fall back to Google Play services. Use the foss build from GitHub to avoid this entirely."
+            }
+          }
+        },
+        "ff2769e5afb39f69fb3e678342a7b10355e1e1c79e82d02c9f16655dc1a1def5": {
+          "antiFeatures": {
+            "NonFreeDep": {
+              "de-DE": "Nur wenn kein UnifiedPush-Verteiler (z. B. ntfy) installiert ist, laufen Benachrichtigungen über die Google Play-Dienste. Wer das ganz vermeiden will, nimmt die foss-Variante von GitHub.",
+              "en-US": "Only if no UnifiedPush distributor (e.g. ntfy) is installed, push notifications fall back to Google Play services. Use the foss build from GitHub to avoid this entirely."
+            }
+          }
+        }
+      }
+    }
+  }
+}

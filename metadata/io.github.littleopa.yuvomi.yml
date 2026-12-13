@@ -1,0 +1,16 @@
+Categories:
+  - Calendar & Agenda
+  - Productivity
+License: MIT
+AuthorName: littleopa
+WebSite: https://github.com/littleopa/yuvomi-android
+SourceCode: https://github.com/littleopa/yuvomi-android
+IssueTracker: https://github.com/littleopa/yuvomi-android/issues
+Changelog: https://github.com/littleopa/yuvomi-android/releases
+
+AutoName: Yuvomi
+
+AntiFeatures:
+  NonFreeDep:
+    en-US: Only if no UnifiedPush distributor (e.g. ntfy) is installed, push notifications fall back to Google Play services. Use the foss build from GitHub to avoid this entirely.
+    de-DE: Nur wenn kein UnifiedPush-Verteiler (z. B. ntfy) installiert ist, laufen Benachrichtigungen über die Google Play-Dienste. Wer das ganz vermeiden will, nimmt die foss-Variante von GitHub.
