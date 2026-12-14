@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797204175000,
+    "timestamp": 1797233075000,
     "version": 20002,
     "name": "littleopa F-Droid repo",
     "icon": "icon.png",
@@ -22,14 +22,14 @@
         "Productivity"
       ],
       "changelog": "https://github.com/littleopa/yuvomi-android/releases",
-      "suggestedVersionCode": "3",
+      "suggestedVersionCode": "5",
       "issueTracker": "https://github.com/littleopa/yuvomi-android/issues",
       "license": "MIT",
       "sourceCode": "https://github.com/littleopa/yuvomi-android",
       "webSite": "https://github.com/littleopa/yuvomi-android",
       "added": 1797158913000,
       "packageName": "io.github.littleopa.yuvomi",
-      "lastUpdated": 1797204171000,
+      "lastUpdated": 1797233070000,
       "localized": {
         "de-DE": {
           "description": "<p>Eine inoffizielle Android-App f\u00fcr <a href=\"https://github.com/ulsklyc/yuvomi\">Yuvomi</a>, den selbst gehosteten Familienplaner (Kalender, Aufgaben, Einkaufslisten, Essensplan, Dokumente und mehr).</p>\n\n<p>Die App zeigt die Weboberfl\u00e4che <b>deines eigenen Yuvomi-Servers</b> als Vollbild-App und erg\u00e4nzt, was der Browser ohne Google nicht bietet:</p>\n<ul>\n<li><b>Push-Benachrichtigungen \u00fcber UnifiedPush</b> \u2013 Erinnerungen und Meldungen kommen sofort \u00fcber eine Verteiler-App wie ntfy oder NextPush. Der Verteiler h\u00e4lt eine einzige, gemeinsame Verbindung f\u00fcr alle Apps; diese App fragt nie selbst ab und hat keinen eigenen Hintergrunddienst: akku- und datensparend.</li>\n<li>Keine Google-Dienste, kein Firebase, kein Tracking, keine Statistik.</li>\n<li>Funktioniert mit einem unver\u00e4nderten Yuvomi-Server: Die App spricht Standard-Web-Push (RFC 8030/8291), der Server schickt einfach an den UnifiedPush-Endpunkt.</li>\n<li>Anmeldung mit Passwort oder Single Sign-on (z. B. Home Assistant / OIDC) bleibt in der App.</li>\n<li>Datei-Upload (Belege, Fotos, Kontakte) und Downloads.</li>\n<li>Helles und dunkles Design, Deutsch und Englisch.</li>\n</ul>\n\n<p><b>Du brauchst</b> einen eigenen Yuvomi-Server (Version 2.x), den dein Handy erreicht, und f\u00fcr Benachrichtigungen einen UnifiedPush-Verteiler (z. B. ntfy, NextPush, Sunup). Benachrichtigungen schaltest du wie gewohnt in den Yuvomi-Einstellungen ein.</p>\n\n<p>Eine Variante mit Google-Push als R\u00fcckfall (auf Handys mit Google Play-Diensten ohne extra App) gibt es auf GitHub.</p>\n\n<p>Diese App geh\u00f6rt nicht zum Yuvomi-Projekt.</p>\n"
@@ -44,6 +44,42 @@
   ],
   "packages": {
     "io.github.littleopa.yuvomi": [
+      {
+        "added": 1797233070000,
+        "apkName": "yuvomi-v1.3.1.apk",
+        "hash": "95a858d6745bc820f97e72571e5e4788fddeda08edefa565a719594977cfc4a2",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "packageName": "io.github.littleopa.yuvomi",
+        "sig": "676185bf20e8cd4c7a1c0c2b770bc41c",
+        "signer": "17e04b4f1e3e02ba1e44d55936ca2265fa305cea7c3e2d6b73682a55e778436b",
+        "size": 475425,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 5,
+        "versionName": "1.3.1"
+      },
       {
         "added": 1797204171000,
         "apkName": "yuvomi-v1.2.0.apk",
@@ -115,42 +151,6 @@
         ],
         "versionCode": 2,
         "versionName": "1.1.0"
-      },
-      {
-        "added": 1797158913000,
-        "apkName": "yuvomi-v1.0.0.apk",
-        "hash": "ff2769e5afb39f69fb3e678342a7b10355e1e1c79e82d02c9f16655dc1a1def5",
-        "hashType": "sha256",
-        "minSdkVersion": 24,
-        "packageName": "io.github.littleopa.yuvomi",
-        "sig": "676185bf20e8cd4c7a1c0c2b770bc41c",
-        "signer": "17e04b4f1e3e02ba1e44d55936ca2265fa305cea7c3e2d6b73682a55e778436b",
-        "size": 374873,
-        "targetSdkVersion": 36,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.POST_NOTIFICATIONS",
-            null
-          ],
-          [
-            "android.permission.WRITE_EXTERNAL_STORAGE",
-            28
-          ],
-          [
-            "android.permission.WAKE_LOCK",
-            null
-          ],
-          [
-            "android.permission.READ_EXTERNAL_STORAGE",
-            28
-          ]
-        ],
-        "versionCode": 1,
-        "versionName": "1.0.0"
       }
     ]
   }
