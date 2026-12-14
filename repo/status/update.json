@@ -16,14 +16,14 @@
     "--use-date-from-apk"
   ],
   "disabled": [],
-  "endTimestamp": 1797233079451,
+  "endTimestamp": 1797244904830,
   "failedBuilds": {},
   "fdroiddata": {
-    "commitId": "643e0bcd38842c2e30ac4491add7a88e9a81178f",
+    "commitId": "dd0a619f504f9107fd640f7f8d9f2ef015540fe4",
     "isDirty": false,
     "modifiedFiles": [],
     "untrackedFiles": [
-      "repo/yuvomi-v1.3.1.apk"
+      "repo/yuvomi-v1.3.2.apk"
     ]
   },
   "jarsigner": "/opt/java/openjdk/bin/jarsigner",
@@ -38,17 +38,17 @@
     "io.github.littleopa.yuvomi"
   ],
   "stages": {
-    "archive_old_apks archive": 1797233071903,
-    "delete_disabled_builds": 1797233071359,
-    "index.make archive": 1797233071905,
-    "index.make repo": 1797233075760,
-    "prepare_apps archive": 1797233071904,
-    "prepare_apps repo": 1797233075754,
-    "process_apks": 1797233071359,
-    "read_added_date_from_all_apks": 1797233071903,
-    "remove_apks": 1797233071902,
-    "scan_repo_files": 1797233071902
+    "archive_old_apks archive": 1797244897186,
+    "delete_disabled_builds": 1797244896630,
+    "index.make archive": 1797244897187,
+    "index.make repo": 1797244901137,
+    "prepare_apps archive": 1797244897187,
+    "prepare_apps repo": 1797244901128,
+    "process_apks": 1797244896631,
+    "read_added_date_from_all_apks": 1797244897186,
+    "remove_apks": 1797244897185,
+    "scan_repo_files": 1797244897185
   },
-  "startTimestamp": 1797233071000,
+  "startTimestamp": 1797244896000,
   "subcommand": "update"
 }
