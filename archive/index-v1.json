@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797244897000,
+    "timestamp": 1797247667000,
     "version": 20002,
     "name": "My First F-Droid Archive Demo",
     "icon": "icon.png",
@@ -22,14 +22,14 @@
         "Productivity"
       ],
       "changelog": "https://github.com/littleopa/yuvomi-android/releases",
-      "suggestedVersionCode": "2",
+      "suggestedVersionCode": "3",
       "issueTracker": "https://github.com/littleopa/yuvomi-android/issues",
       "license": "MIT",
       "sourceCode": "https://github.com/littleopa/yuvomi-android",
       "webSite": "https://github.com/littleopa/yuvomi-android",
       "added": 1797158913000,
       "packageName": "io.github.littleopa.yuvomi",
-      "lastUpdated": 1797244895000,
+      "lastUpdated": 1797247666000,
       "localized": {
         "en-US": {
           "name": "Yuvomi"
@@ -39,6 +39,42 @@
   ],
   "packages": {
     "io.github.littleopa.yuvomi": [
+      {
+        "added": 1797204171000,
+        "apkName": "yuvomi-v1.2.0.apk",
+        "hash": "cfa602fd5bfacca550b1f92bd4acfe96f76f48850a33a5d023f95576393bda87",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "packageName": "io.github.littleopa.yuvomi",
+        "sig": "676185bf20e8cd4c7a1c0c2b770bc41c",
+        "signer": "17e04b4f1e3e02ba1e44d55936ca2265fa305cea7c3e2d6b73682a55e778436b",
+        "size": 474685,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 3,
+        "versionName": "1.2.0"
+      },
       {
         "added": 1797158913000,
         "apkName": "yuvomi-v1.1.0.apk",

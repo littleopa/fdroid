@@ -14,7 +14,7 @@
       }
     },
     "address": "https://littleopa.github.io/fdroid/archive",
-    "timestamp": 1797244897000,
+    "timestamp": 1797247667000,
     "categories": {
       "Calendar & Agenda": {
         "name": {
@@ -38,7 +38,7 @@
         ],
         "changelog": "https://github.com/littleopa/yuvomi-android/releases",
         "issueTracker": "https://github.com/littleopa/yuvomi-android/issues",
-        "lastUpdated": 1797244895000,
+        "lastUpdated": 1797247666000,
         "license": "MIT",
         "sourceCode": "https://github.com/littleopa/yuvomi-android",
         "webSite": "https://github.com/littleopa/yuvomi-android",
@@ -49,6 +49,52 @@
         "preferredSigner": "17e04b4f1e3e02ba1e44d55936ca2265fa305cea7c3e2d6b73682a55e778436b"
       },
       "versions": {
+        "cfa602fd5bfacca550b1f92bd4acfe96f76f48850a33a5d023f95576393bda87": {
+          "added": 1797204171000,
+          "file": {
+            "name": "/yuvomi-v1.2.0.apk",
+            "sha256": "cfa602fd5bfacca550b1f92bd4acfe96f76f48850a33a5d023f95576393bda87",
+            "size": 474685
+          },
+          "manifest": {
+            "versionName": "1.2.0",
+            "versionCode": 3,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "17e04b4f1e3e02ba1e44d55936ca2265fa305cea7c3e2d6b73682a55e778436b"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeDep": {
+              "de-DE": "Nur wenn kein UnifiedPush-Verteiler (z. B. ntfy) installiert ist, laufen Benachrichtigungen über die Google Play-Dienste. Wer das ganz vermeiden will, nimmt die foss-Variante von GitHub.",
+              "en-US": "Only if no UnifiedPush distributor (e.g. ntfy) is installed, push notifications fall back to Google Play services. Use the foss build from GitHub to avoid this entirely."
+            }
+          }
+        },
         "bebc94b43e68ffcb529b7dde5510e39254009142b5f734b9e631f2088a12928c": {
           "added": 1797158913000,
           "file": {
